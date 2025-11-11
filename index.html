@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pos 4 – Bruto, Netto, Tara</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Pos 4 – Bruto, Netto, Tara</h1>
+    <div class="status">
+      <div>Nyawa: <span id="lives"></span></div>
+      <div>Skor: <span id="score">0</span></div>
+      <div>Hint tersisa: <span id="hintCount">10</span></div>
+    </div>
+    <div id="qNumber"></div>
+    <div id="questionText"></div>
+    <div id="choices"></div>
+    <button class="btn btn--hint" id="btnHint">Tampilkan Hint</button>
+    <button class="btn btn--next" id="btnNext" disabled>Soal Selanjutnya</button>
+    <div id="hintBox"></div>
+  </div>
+
+  <!-- Audio -->
+  <audio id="correctSound" src="correct.mp3"></audio>
+  <audio id="wrongSound" src="wrong.mp3"></audio>
+
+  <script src="script.js"></script>
+</body>
+</html>
